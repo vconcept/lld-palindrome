@@ -1,0 +1,64 @@
+📌 1. Problem Definition
+
+Name: IsPalindrome
+
+Objective:
+Determine whether a given word is a palindrome.
+
+A word is a palindrome if it reads the same:
+
+Left → Right
+Right → Left
+
+Functional Requirements
+
+The system should:
+
+Accept a word (string input).
+Compare characters at opposite ends.
+Continue comparison inward if characters match.
+Stop immediately if characters differ.
+Return whether the word is a palindrome.
+
+
+Processing Logic (From Instructions)
+
+Comparison Rules
+Compare first and last characters.
+If equal → test remaining substring.
+If different → stop (NOT palindrome).
+Stop Conditions
+Empty word → palindrome 
+Single character → palindrome 
+
+
+Algorithm Design (Iterative Approach)
+Step-by-Step Flow
+
+Initialize:
+left = 0
+right = length(word) - 1
+While left < right:
+Compare word[left] and word[right]
+If different → return FALSE
+Else:
+left++
+right--
+If loop completes → return TRUE
+
+
+Pseudocode
+
+FUNCTION isPalindrome(word):
+
+    left ← 0
+    right ← length(word) - 1
+
+    WHILE left < right:
+        IF word[left] ≠ word[right]:
+            RETURN false
+
+        left ← left + 1
+        right ← right - 1
+
+    RETURN true
